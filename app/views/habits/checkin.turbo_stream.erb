@@ -1,0 +1,5 @@
+<turbo-stream action="replace" target="habit_<%= @habit.id %>">
+  <template>
+    <%= render partial: 'dashboard', locals: { habits: current_user.habits } %>
+  </template>
+</turbo-stream>

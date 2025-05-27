@@ -1,0 +1,17 @@
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+  <% habits.each do |habit| %>
+    <div class="p-4 bg-white rounded-2xl shadow">
+      <h2 class="text-xl font-bold"><%= habit.name %></h2>
+      <p class="text-sm text-gray-600"><%= habit.description %></p>
+      <p class="mt-2 text-sm">Current streak: <%= habit.current_streak %> days</p>
+      <p class="text-sm">Longest streak: <%= habit.longest_streak %> days</p>
+      <p class="text-sm">Consistency: <%= habit.consistency %>%</p>
+   <%= button_to 'Check-in Today',
+      checkin_habit_path(habit, date: Date.today),
+      method: :post,
+      form: { data: { turbo_stream: true } },
+      class: "mt-2 text-blue-500 hover:underline bg-transparent" %>
+
+    </div>
+  <% end %>
+</div>
