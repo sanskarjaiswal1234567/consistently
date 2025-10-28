@@ -8,7 +8,7 @@ gem 'tailwindcss-rails'
 gem 'byebug'
 gem 'whenever', require: false
 gem 'redis'
-gem "tailwindcss-ruby", "3.4.13"
+gem "tailwindcss-ruby", "4.1.16"
 gem 'hotwire-rails'
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
